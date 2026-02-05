@@ -1,0 +1,12 @@
+<div>
+<h1>hellow {{firstName}} {{lastName}}  </h1>
+<P> i am {{isIsraeli ? "Israeli" : "Not Israeli"}}</P>
+<p>i have {{numOfChildren}} children</p>
+<p>my identity card is {{identityCard}}</p>
+<p>my birth date is {{BornDate }}</p>
+<div id="image">
+<img [src]="imageSrc" alt="my image" width="300" height="200" [hidden]="isHidden">
+<button (click)="showMessage()">{{text}}</button>
+
+</div>
+ </div>

@@ -1,0 +1,15 @@
+h1{
+    color:rgb(158, 193, 68);
+}
+::ng-deep{
+   p {
+  font-size: 1.2rem;
+  color: #333;
+  margin: 10px 0;
+}
+    div{
+        border:2px solid;
+        margin: auto;
+        margin-bottom: 10px;
+    }
+}
